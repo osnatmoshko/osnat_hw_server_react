@@ -1,10 +1,11 @@
 import React from "react";
-import TablesList from "./components/TablesList";
+import TablesList from "./components/PersonList";
+import PersonList from "./components/PersonList";
 
 function App() {
   return (
     <div>
-      <TablesList/>
+      <PersonList/>
     </div>
   );
 }
